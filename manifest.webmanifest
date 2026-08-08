@@ -1,0 +1,11 @@
+{
+  "name": "Tangkap Koordinat",
+  "short_name": "Koordinat",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#071d2c",
+  "theme_color": "#071d2c",
+  "lang": "ms"
+}
